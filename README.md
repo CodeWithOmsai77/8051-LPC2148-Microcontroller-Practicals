@@ -131,6 +131,10 @@ Use this checklist when adapting an example to a physical board or simulator:
 - [ ] Record the expected input/output behaviour and test both normal and failure conditions.
 - [ ] Separate hardware-dependent validation from compiler-only checks.
 
+## Related Embedded System Work
+
+[FlameGuard — Arduino Fire Detection](https://github.com/CodeWithOmsai77/FlameGuard-Fire-Detection) is a separate sensor/LCD/Bluetooth prototype. It complements these 8051 and LPC2148 examples but uses different hardware and libraries; do not reuse pin assignments or device headers without adapting them.
+
 ## Practical Status and Limitations
 
 The source files are educational starting points. The presence of a program in this repository does not mean it has been validated on every board revision. For each practical, record the board, toolchain version, wiring, test procedure and observed result in its project notes. In particular, distinguish code compilation from successful peripheral operation on hardware.
